@@ -3,7 +3,7 @@
 Mac 메뉴바에서 단축키를 누르고 말하면, 지금 커서가 있는 입력칸에 받아쓴 글이 바로 들어가는 받아쓰기 앱이에요.
 음성은 인터넷으로 보내지 않고 이 Mac 안에서만 처리해요.
 
-[**최신 버전 내려받기 (dmg)**](https://github.com/seokhyun-mcyk/holestore-dictation-mac/releases/latest)
+[**최신 버전 내려받기 (dmg)**](https://github.com/holestore/holestore-dictation-mac/releases/latest)
 
 ## 이런 앱이에요
 
@@ -27,7 +27,7 @@ Intel Mac은 지원하지 않아요(MLX가 Apple Silicon 전용).
 
 ## 설치
 
-1. [릴리스](https://github.com/seokhyun-mcyk/holestore-dictation-mac/releases/latest)에서 `HOLESTORE-Dictation-<버전>.dmg`를 받아 열어요.
+1. [릴리스](https://github.com/holestore/holestore-dictation-mac/releases/latest)에서 `HOLESTORE-Dictation-<버전>.dmg`를 받아 열어요.
 2. `HOLESTORE 받아쓰기`를 `Applications` 폴더로 끌어다 놓아요.
 3. 처음 켜면 안내 창이 떠요. 순서대로 따라 하면 돼요.
    - 손쉬운 사용 권한: 단축키를 알아듣고, 받아쓴 글을 입력칸에 넣어요.
@@ -43,7 +43,7 @@ fn을 눌렀을 때 이모지 창이 뜨면 시스템 설정 > 키보드에서 "
 
 ## 문제 알리기
 
-[Issues](https://github.com/seokhyun-mcyk/holestore-dictation-mac/issues)에 남겨 주세요. 메뉴바 아이콘 > 정보에서 버전을 확인할 수 있어요.
+[Issues](https://github.com/holestore/holestore-dictation-mac/issues)에 남겨 주세요. 메뉴바 아이콘 > 정보에서 버전을 확인할 수 있어요.
 
 ## 만든 곳
 
